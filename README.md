@@ -40,11 +40,14 @@ all nine states, both visual variants, and all four supported sizes.
 
 ## Install
 
-Install directly from GitHub:
+Not yet published to npm. Install from GitHub:
 
 ```bash
 npm install git+ssh://git@github.com/Schoolees/thinking-orbs.git
 ```
+
+The package is ESM-only and ships its own TypeScript declarations. It has no
+runtime dependencies.
 
 For local development inside your local project:
 
