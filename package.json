@@ -2,6 +2,15 @@
   "name": "@schoolees/thinking-orbs",
   "version": "0.1.0",
   "description": "Framework-free animated thinking orbs for AI-driven interfaces",
+  "author": "Schoolees",
+  "homepage": "https://schoolees.github.io/thinking-orbs/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Schoolees/thinking-orbs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Schoolees/thinking-orbs/issues"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -35,7 +44,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "check": "npm run typecheck && npm run test && npm run build && npm run build:demo"
+    "check": "npm run typecheck && npm run test && npm run build && npm run build:demo",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
   },
   "keywords": [
     "vanilla-javascript",
@@ -54,5 +64,11 @@
     "vite": "^6.3.5",
     "vite-plugin-dts": "^4.5.4",
     "vitest": "^3.2.4"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
